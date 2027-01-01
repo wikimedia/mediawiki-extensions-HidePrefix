@@ -1,8 +1,9 @@
 {
 	"@metadata": {
 		"authors": [
-			"AnakngAraw"
+			"AnakngAraw",
+			"Jojit fb"
 		]
 	},
-	"hideprefix-desc": "Nagtatago ng unlapi (pangalan ng puwang na pampangalan) sa loob ng mga kawing at mga pamagat ng pahina"
+	"hideprefix-desc": "Nagtatago ng unlapi (pangalan ng puwang na pampangalan) sa loob ng mga link at mga pamagat ng pahina"
 }
